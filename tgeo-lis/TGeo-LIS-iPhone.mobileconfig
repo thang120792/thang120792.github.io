@@ -270,9 +270,9 @@ BAAAANz53t7/B9JD23pIKNKDAAAAAElFTkSuQmCC
 			<key>Label</key>
 			<string>TGeo LIS</string>
 			<key>PayloadDescription</key>
-			<string>Cài đặt biểu tượng ứng dụng TGeo LIS: Bản đồ Địa chính DGN/DWG &amp; VN-2000 ra màn hình chính iPhone</string>
+			<string>Cài đặt ứng dụng TGeo LIS 2.0 Max Pro: Bản đồ Địa chính 3D, DGN/DWG, Viễn thám, Camera AR &amp; VN-2000 ra màn hình chính iPhone</string>
 			<key>PayloadDisplayName</key>
-			<string>TGeo LIS (VN-2000 &amp; DGN/DWG)</string>
+			<string>TGeo LIS 2.0 Max Pro (VN-2000 &amp; 3D GIS)</string>
 			<key>PayloadIdentifier</key>
 			<string>vn.leducthang.tgeolis.webclip</string>
 			<key>PayloadType</key>
@@ -280,7 +280,7 @@ BAAAANz53t7/B9JD23pIKNKDAAAAAElFTkSuQmCC
 			<key>PayloadUUID</key>
 			<string>8A7E92B4-5C1D-4E8B-9F10-202612297768</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -288,9 +288,9 @@ BAAAANz53t7/B9JD23pIKNKDAAAAAElFTkSuQmCC
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>Bộ cài đặt trực tiếp ứng dụng TGeo LIS: Đọc DGN v7/v8, DWG, chuyển đổi DGN sang DWG giữ nguyên tọa độ VN-2000 và liên kết cổng VNPT-iLIS LPM. Tác giả: Lê Đức Thắng - ĐT/Zalo: 0965357768.</string>
+	<string>Bộ cài đặt trực tiếp TGeo LIS 2.0 Max Pro (18 tính năng Khảo sát Thực địa, GIS, Viễn thám, Bản đồ 3D DEM, Đo Camera AR, 90° AR, MBTiles Offline, RTK CORS, DGN v7/v8 sang DWG &amp; VNPT-iLIS LPM). Tác giả: Lê Đức Thắng - ĐT/Zalo: 0965357768.</string>
 	<key>PayloadDisplayName</key>
-	<string>TGeo LIS — Bản đồ Địa chính &amp; VN-2000</string>
+	<string>TGeo LIS 2.0 Max Pro — Địa chính, GIS, Viễn thám &amp; 3D</string>
 	<key>PayloadIdentifier</key>
 	<string>vn.leducthang.tgeolis.profile</string>
 	<key>PayloadOrganization</key>
