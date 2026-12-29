@@ -1,19 +1,20 @@
 {
     "appId":  "vn.leducthang.tgeolis",
-    "version":  "2.1.1",
-    "buildNumber":  8,
+    "version":  "2.2.0",
+    "buildNumber":  9,
     "minRequiredBuild":  1,
     "mandatory":  false,
-    "releasedAtIso":  "2026-12-29T13:50:58Z",
-    "title":  "TGeo LIS Max Pro v2.1.1 (Build 8)",
+    "releasedAtIso":  "2026-12-29T14:15:31Z",
+    "title":  "TGeo LIS Max Pro v2.2.0 (Build 9)",
     "notes":  [
-                  "Sửa triệt để lỗi \"IntentFile plugin is not implemented on ios\" trên iPhone: tích hợp trình chọn Tệp iOS gốc (UIDocumentPicker) \u0026 nhận trực tiếp tệp DGN/DWG chia sẻ từ Zalo",
-                  "Hệ thống Tự động Kiểm tra \u0026 Cập nhật OTA 1 chạm ổn định cho iPhone và Android (giữ nguyên 100% Bản quyền VIP \u0026 dữ liệu thực địa)",
-                  "Đọc siêu tốc bản đồ Quy hoạch sử dụng đất DGN v8 75–150 MB (Global Origin, bảng màu 256 RGB, tô vùng QHSDD)"
+                  "Giao diện Buồng lái Bản đồ Thực địa Pro (Pro Map Cockpit) kính tối hiện đại với 5 nút nổi Trái, 6 nút nổi Phải và chế độ Toàn màn hình Thực địa",
+                  "Chồng ghép nhiều tờ bản đồ (📁+) cùng lúc trên một màn hình (chồng bản đồ Địa chính lên QHSDD 2030) kèm Quản lý bật/tắt từng tệp và từng Level độc lập",
+                  "Tìm kiếm tức thì (🔍) số thửa, loại đất (ONT, LUC, BHK...), tên xã không dấu trên hơn 300.000 đối tượng DGN/DWG hoặc tọa độ VN-2000 / WGS84",
+                  "Thanh thông số thực địa 3 dòng (WGS84 / VN-2000 / Nguồn ảnh vệ tinh) kèm nút Sao chép 1 chạm và Menu thao tác nhanh tại Tâm chữ thập (⌖)"
               ],
     "webUrl":  "https://thang120792.github.io/tgeo-lis/",
     "installPageUrl":  "https://thang120792.github.io/tgeo-lis/cai-dat.html",
     "apkUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.apk",
     "ipaUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.ipa",
-    "sha256Apk":  "e6b339505a4dfb889d9da7556a0f93dd9366d3455c75901c627fc259eb25345e"
+    "sha256Apk":  "ae7b40cb7fa295e24490b513366a0a27b295a18b2aa9f5ebc431e1959a64d5f5"
 }
