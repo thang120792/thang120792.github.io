@@ -1,9 +1,16 @@
-// TGeo LIS Offline Service Worker (Android & iPhone iOS PWA) - Tác giả: Lê Đức Thắng (0965357768)
-// Lưu đệm khung ứng dụng và bản đồ đường OpenFreeMap / CARTO; KHÔNG lưu đệm ảnh vệ tinh Esri.
+// TGeo LIS Offline Service Worker & OTA Hot-Updater (Android & iPhone iOS PWA) - Tác giả: Lê Đức Thắng (0965357768)
+// Lưu đệm khung ứng dụng và bản đồ đường ngoại tuyến; KHÔNG lưu đệm version.json để kiểm tra bản cập nhật luôn tức thì.
 const OSM_TILE_CACHE = 'tgeolis-offline-osm-v1';
-const APP_SHELL_CACHE = 'tgeolis-app-shell-v4';
+const APP_SHELL_CACHE = 'tgeolis-app-shell-b7';
 
 self.addEventListener('install', () => self.skipWaiting());
+
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
+
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
@@ -23,8 +30,13 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
 
-  // Tuyệt đối KHÔNG chặn tệp cấu hình iOS .mobileconfig và trang cai-dat.html để Safari xử lý cài đặt gốc
-  if (url.pathname.endsWith('.mobileconfig') || url.pathname.endsWith('/cai-dat.html')) {
+  // Tuyệt đối KHÔNG lưu đệm tệp khai báo cập nhật version.json, hồ sơ .mobileconfig và trang cai-dat.html
+  if (
+    url.pathname.endsWith('/version.json') ||
+    url.pathname.endsWith('version.json') ||
+    url.pathname.endsWith('.mobileconfig') ||
+    url.pathname.endsWith('/cai-dat.html')
+  ) {
     return;
   }
 
