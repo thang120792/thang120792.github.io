@@ -2,53 +2,308 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
-  <title>Bộ Cài iPhone — TGeo LIS 2.0 Max Pro (Lê Đức Thắng - 0965357768)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="TGeo LIS" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
   <link rel="apple-touch-icon" href="./icon-512.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>TGeo LIS</title>
+  <script>
+    // Nếu người dùng đã bấm "Thêm vào MH chính" ngay từ trang này và mở icon từ Màn hình chính iPhone -> vào thẳng App!
+    if (
+      window.navigator.standalone === true ||
+      (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches)
+    ) {
+      window.location.replace('./index.html');
+    }
+    // Làm mới Service Worker cũ (nếu có) để không chặn cài đặt
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function(regs) {
+        regs.forEach(function(r) { r.update(); });
+      }).catch(function() {});
+    }
+  </script>
   <style>
     * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { margin: 0; min-height: 100dvh; background: radial-gradient(circle at top, #1e293b, #020617 70%); color: #f8fafc; display: flex; align-items: center; justify-content: center; padding: 20px; }
-    .card { width: 100%; max-width: 440px; background: rgba(15, 23, 42, 0.95); border: 1px solid rgba(34, 211, 238, 0.45); border-radius: 24px; padding: 24px 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.65); text-align: center; }
-    .logo { width: 88px; height: 88px; border-radius: 22px; border: 2px solid #fbbf24; margin: 0 auto 12px; display: block; }
-    .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; background: rgba(6, 182, 212, 0.18); border: 1px solid rgba(34, 211, 238, 0.55); color: #67e8f9; font-size: 11px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 6px; }
-    h1 { margin: 0; font-size: 22px; color: #fbbf24; }
-    .author { margin: 6px 0 16px; font-size: 13px; color: #38bdf8; font-weight: 600; }
-    .desc { font-size: 12.8px; color: #cbd5e1; line-height: 1.55; margin-bottom: 18px; text-align: left; background: #020617; padding: 12px 14px; border-radius: 14px; border: 1px solid #1e293b; }
-    .btn-install { display: block; width: 100%; padding: 15px 16px; border-radius: 16px; background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #020617; font-weight: 800; font-size: 15px; text-decoration: none; box-shadow: 0 8px 24px rgba(245, 158, 11, 0.35); margin-bottom: 10px; }
-    .btn-open { display: block; width: 100%; padding: 13px 16px; border-radius: 16px; background: #1e293b; color: #38bdf8; font-weight: 700; font-size: 14px; text-decoration: none; border: 1px solid rgba(56, 189, 248, 0.45); }
-    .steps { margin-top: 18px; text-align: left; font-size: 12.5px; color: #94a3b8; line-height: 1.6; }
-    .steps b { color: #fef08a; }
-    .zalo-warn { display: none; background: #7f1d1d; border: 1px solid #f87171; color: #fecaca; padding: 12px; border-radius: 14px; font-size: 13px; font-weight: 600; margin-bottom: 14px; text-align: left; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background: radial-gradient(circle at top, #1e293b, #020617 72%);
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 450px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      border-radius: 24px;
+      padding: 20px 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+      text-align: center;
+    }
+    .logo { width: 76px; height: 76px; border-radius: 20px; border: 2px solid #fbbf24; margin: 0 auto 10px; display: block; }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(6, 182, 212, 0.18);
+      border: 1px solid rgba(34, 211, 238, 0.55);
+      color: #67e8f9;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 5px;
+    }
+    h1 { margin: 0; font-size: 21px; color: #fbbf24; }
+    .author { margin: 4px 0 14px; font-size: 12.5px; color: #38bdf8; font-weight: 700; }
+
+    .warn-box {
+      display: none;
+      background: #7f1d1d;
+      border: 1.5px solid #f87171;
+      color: #fef2f2;
+      padding: 12px;
+      border-radius: 14px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      margin-bottom: 14px;
+      text-align: left;
+    }
+    .copy-btn {
+      margin-top: 8px;
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: none;
+      background: #fbbf24;
+      color: #020617;
+      font-weight: 800;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .apple-guide {
+      background: linear-gradient(145deg, rgba(6, 78, 59, 0.45), rgba(2, 6, 23, 0.95));
+      border: 1.5px solid #34d399;
+      border-radius: 18px;
+      padding: 14px;
+      text-align: left;
+      margin-bottom: 14px;
+    }
+    .apple-guide-hdr {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #6ee7b7;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 12.5px;
+      color: #e2e8f0;
+      line-height: 1.48;
+      margin-bottom: 8px;
+    }
+    .step-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      background: #10b981;
+      color: #020617;
+      font-weight: 900;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .ios-ico {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: #1e293b;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+      font-weight: 800;
+      font-size: 11.5px;
+      vertical-align: middle;
+    }
+
+    .btn-primary {
+      display: block;
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #fbbf24, #f59e0b);
+      color: #020617;
+      font-weight: 900;
+      font-size: 14.5px;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.35);
+      margin-bottom: 10px;
+    }
+
+    .pc-qr-box {
+      display: none;
+      background: #020617;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+    .pc-qr-box img {
+      width: 132px;
+      height: 132px;
+      border-radius: 10px;
+      background: #fff;
+      padding: 4px;
+      display: block;
+      margin: 6px auto;
+    }
+
+    .alt-box {
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+      padding: 12px;
+      text-align: left;
+    }
+    .alt-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #94a3b8;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .alt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn-alt {
+      display: block;
+      padding: 10px 8px;
+      border-radius: 12px;
+      background: #0f172a;
+      border: 1px solid #334155;
+      color: #cbd5e1;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+    }
+    .btn-alt b { display: block; color: #38bdf8; font-size: 12px; margin-bottom: 2px; }
   </style>
 </head>
 <body>
   <div class="card">
     <img src="./icon-512.png" alt="TGeo LIS" class="logo" />
-    <div class="badge">SIÊU BẢN CẬP NHẬT MAX PRO 2.0</div>
+    <div class="badge">BẢN QUYỀN CHÍNH THỨC • MAX PRO 2.0</div>
     <h1>TGeo LIS v2.0.0 Max Pro</h1>
     <div class="author">Tác giả: Lê Đức Thắng • ĐT/Zalo: 0965357768</div>
-    <div id="zaloWarn" class="zalo-warn">
-      ⚠️ Bạn đang mở trong Zalo. Hãy bấm dấu <b>•••</b> ở góc trên bên phải rồi chọn <b>"Mở bằng Safari"</b> để cài đặt lên iPhone!
+
+    <!-- Cảnh báo khi mở trong Zalo / Messenger -->
+    <div id="inAppWarn" class="warn-box">
+      ⚠️ <b>Bạn đang mở trong Zalo / Facebook!</b><br/>
+      iPhone bắt buộc cài ứng dụng qua trình duyệt <b>Safari</b>. Hãy bấm dấu <b>•••</b> ở góc trên bên phải màn hình rồi chọn <b>&ldquo;Mở bằng Safari&rdquo;</b>!
+      <button class="copy-btn" onclick="copyInstallLink()">📋 Sao chép đường dẫn để dán vào Safari</button>
     </div>
-    <div class="desc">
-      • <b>18 Module Khảo sát Thực địa · GIS · Viễn thám · Bản đồ 3D DEM</b><br/>
-      • Đọc &amp; Xuất 9 định dạng: <b>DGN v7/v8, DWG, DXF, SHP, MapInfo TAB/MIF, MBTiles, GML, Excel, KMZ/GPX</b><br/>
-      • <b>Đo Camera AR</b> (dài/cao/S/vật chuẩn), <b>Vuông góc 90° AR</b>, <b>GPS Map Camera EXIF</b><br/>
-      • <b>Kho ảnh Landsat 8/9 &amp; Sentinel-2</b>, <b>Wayback 2014–2024</b>, <b>NASA NDVI</b>, <b>Bình độ 10m</b><br/>
-      • <b>Đo đất Gmapper</b> (m²/ha/Sào Bắc-Trung-Nam), <b>Form QR Nhóm</b>, <b>RTK CORS Việt Nam</b> &amp; <b>VNPT-iLIS LPM</b>
+
+    <!-- Cảnh báo khi mở bằng Chrome / Google trên iPhone -->
+    <div id="iosChromeWarn" class="warn-box">
+      ⚠️ <b>Bạn đang mở bằng Chrome / Google trên iPhone!</b><br/>
+      Trên iPhone, chỉ trình duyệt <b>Safari</b> mới có quyền đưa ứng dụng ra Màn hình chính. Hãy bấm nút dưới để chép link rồi mở bằng <b>Safari</b>:
+      <button class="copy-btn" onclick="copyInstallLink()">📋 Sao chép đường dẫn để mở trong Safari</button>
     </div>
-    <a class="btn-install" href="./TGeo-LIS-iPhone.mobileconfig">📲 CÀI BỘ CÀI 2.0 MAX PRO LÊN IPHONE (.mobileconfig)</a>
-    <a class="btn-open" href="./index.html">🚀 Mở Trực Tiếp TGeo LIS 2.0 Max Pro</a>
-    <div class="steps">
-      <b>Hướng dẫn 3 bước cài ra màn hình chính iPhone (không cần cáp, không hết hạn):</b><br/>
-      1. Mở trang này bằng <b>Safari</b> và bấm nút vàng <b>Cài Bộ Cài 2.0 Max Pro</b> → chọn <b>Cho phép</b>.<br/>
-      2. Mở <b>Cài đặt (Settings)</b> của iPhone → bấm vào dòng <b>Đã tải về hồ sơ (Profile Downloaded)</b> ngay đầu trang.<br/>
-      3. Bấm <b>Cài đặt (Install)</b> ở góc trên bên phải → ứng dụng <b>TGeo LIS 2.0 Max Pro</b> sẽ xuất hiện ngay ngoài màn hình chính!
+
+    <!-- Mã QR hiển thị khi người dùng đang mở trang này trên Máy tính -->
+    <div id="pcQrBox" class="pc-qr-box">
+      <div style="font-size: 12px; font-weight: 800; color: #fbbf24;">📱 Bạn đang xem trên Máy tính — Quét QR bằng Camera iPhone:</div>
+      <img src="data:image/gif;base64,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" alt="QR cài đặt iPhone" />
+      <div style="font-size: 11px; color: #94a3b8;">Đưa Camera iPhone lên quét mã này &rarr; chọn mở bằng <b>Safari</b> để cài ra màn hình chính iPhone trong 5 giây.</div>
+    </div>
+
+    <!-- CÁCH CHUẨN APPLE SAFARI (HOẠT ĐỘNG 100% TRÊN MỌI IPHONE iOS 15/16/17/18) -->
+    <div class="apple-guide">
+      <div class="apple-guide-hdr">✅ Cài Ra Màn Hình Chính iPhone (Chuẩn Apple Safari — 100% Thành Công)</div>
+      <div class="step-row">
+        <span class="step-num">1</span>
+        <div>
+          Ngay tại trình duyệt <b>Safari</b> này, bấm nút <b>Chia sẻ</b> <span class="ios-ico">⬆️</span> ở thanh dưới cùng màn hình iPhone.
+        </div>
+      </div>
+      <div class="step-row">
+        <span class="step-num">2</span>
+        <div>
+          Kéo danh sách lên và chạm vào dòng <b>&ldquo;Thêm vào MH chính&rdquo;</b> (<i>Add to Home Screen</i> <span class="ios-ico">＋</span>).
+        </div>
+      </div>
+      <div class="step-row" style="margin-bottom: 0;">
+        <span class="step-num">3</span>
+        <div>
+          Bấm <b>&ldquo;Thêm&rdquo;</b> (<i>Add</i>) ở góc trên bên phải &rarr; Ứng dụng <b>TGeo LIS</b> xuất hiện ngay ngoài màn hình chính, chạy toàn màn hình Offline vĩnh viễn (không cần vào Cài đặt cấu hình)!
+        </div>
+      </div>
+    </div>
+
+    <a class="btn-primary" href="./index.html?install=1">🚀 MỞ NGAY TGeo LIS 2.0 MAX PRO</a>
+
+    <div class="alt-box">
+      <div class="alt-title">Tải Bộ Cài Gốc Cho Thiết Bị &amp; Tài Liệu</div>
+      <div class="alt-grid">
+        <a class="btn-alt" href="https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.ipa">
+          <b>📦 Gói iPhone (.IPA)</b>
+          Cài qua Sideloadly / TrollStore
+        </a>
+        <a class="btn-alt" href="https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.apk">
+          <b>🤖 Bản Android (.APK)</b>
+          Cài trực tiếp máy Android
+        </a>
+      </div>
     </div>
   </div>
+
   <script>
-    if (/Zalo/i.test(navigator.userAgent)) {
-      document.getElementById('zaloWarn').style.display = 'block';
+    (function() {
+      var ua = navigator.userAgent || '';
+      var isInApp = /Zalo|FBAN|FBAV|Instagram|Line/i.test(ua);
+      var isIPhoneOrIPad = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var isIosAltBrowser = isIPhoneOrIPad && /CriOS|FxiOS|EdgiOS|GSA/i.test(ua);
+
+      if (isInApp) {
+        document.getElementById('inAppWarn').style.display = 'block';
+      } else if (isIosAltBrowser) {
+        document.getElementById('iosChromeWarn').style.display = 'block';
+      } else if (!isIPhoneOrIPad && !/Android/i.test(ua)) {
+        document.getElementById('pcQrBox').style.display = 'block';
+      }
+    })();
+
+    function copyInstallLink() {
+      var url = 'https://thang120792.github.io/tgeo-lis/cai-dat.html';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function() {
+          alert('Đã sao chép đường dẫn! Hãy mở trình duyệt Safari trên iPhone và dán vào thanh địa chỉ.');
+        });
+      } else {
+        prompt('Sao chép đường dẫn sau và dán vào Safari:', url);
+      }
     }
   </script>
 </body>

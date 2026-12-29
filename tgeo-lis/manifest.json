@@ -1,8 +1,8 @@
 {
-  "name": "TGeo LIS: Bản đồ Địa chính & VN-2000",
+  "name": "TGeo LIS 2.0 Max Pro: Địa chính, GIS & VN-2000",
   "short_name": "TGeo LIS",
-  "description": "Ứng dụng đọc bản vẽ DGN, DWG, DXF, Shapefile, chuyển đổi DGN sang DWG bảo toàn tọa độ VN-2000 và kết nối VNPT-iLIS — Tác giả: Lê Đức Thắng (0965357768)",
-  "start_url": "./",
+  "description": "Siêu ứng dụng Bản đồ Địa chính 3D, đọc & chuyển đổi DGN v7/v8 sang DWG, Viễn thám, Camera AR, RTK CORS & VNPT-iLIS — Tác giả: Lê Đức Thắng (0965357768)",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0f172a",
