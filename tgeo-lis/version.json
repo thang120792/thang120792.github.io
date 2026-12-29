@@ -1,19 +1,19 @@
 {
     "appId":  "vn.leducthang.tgeolis",
-    "version":  "2.1.0",
-    "buildNumber":  7,
+    "version":  "2.1.1",
+    "buildNumber":  8,
     "minRequiredBuild":  1,
     "mandatory":  false,
-    "releasedAtIso":  "2026-12-29T13:37:29Z",
-    "title":  "TGeo LIS Max Pro v2.1.0 (Build 7)",
+    "releasedAtIso":  "2026-12-29T13:50:58Z",
+    "title":  "TGeo LIS Max Pro v2.1.1 (Build 8)",
     "notes":  [
-                  "Hệ thống Tự động Kiểm tra \u0026 Cập nhật OTA 1 chạm ổn định cho iPhone và Android",
-                  "Đọc siêu tốc bản đồ Quy hoạch sử dụng đất DGN v8 75-150 MB (Global Origin, bảng màu 256 RGB, tô vùng QHSDD)",
-                  "Bảo toàn 100% Mã thiết bị, Bản quyền VIP và toàn bộ dữ liệu đo đạc thực địa khi nâng cấp"
+                  "Sửa triệt để lỗi \"IntentFile plugin is not implemented on ios\" trên iPhone: tích hợp trình chọn Tệp iOS gốc (UIDocumentPicker) \u0026 nhận trực tiếp tệp DGN/DWG chia sẻ từ Zalo",
+                  "Hệ thống Tự động Kiểm tra \u0026 Cập nhật OTA 1 chạm ổn định cho iPhone và Android (giữ nguyên 100% Bản quyền VIP \u0026 dữ liệu thực địa)",
+                  "Đọc siêu tốc bản đồ Quy hoạch sử dụng đất DGN v8 75–150 MB (Global Origin, bảng màu 256 RGB, tô vùng QHSDD)"
               ],
     "webUrl":  "https://thang120792.github.io/tgeo-lis/",
     "installPageUrl":  "https://thang120792.github.io/tgeo-lis/cai-dat.html",
     "apkUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.apk",
     "ipaUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.ipa",
-    "sha256Apk":  "8bcd9e4cd3077c4c0602c0dd8ab6383679f235cc8feb25c9a31b47e27d587bd8"
+    "sha256Apk":  "e6b339505a4dfb889d9da7556a0f93dd9366d3455c75901c627fc259eb25345e"
 }
