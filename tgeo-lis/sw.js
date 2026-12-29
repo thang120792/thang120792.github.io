@@ -1,7 +1,7 @@
 // TGeo LIS Offline Service Worker (Android & iPhone iOS PWA) - Tác giả: Lê Đức Thắng (0965357768)
 // Lưu đệm khung ứng dụng và bản đồ đường OpenFreeMap / CARTO; KHÔNG lưu đệm ảnh vệ tinh Esri.
 const OSM_TILE_CACHE = 'tgeolis-offline-osm-v1';
-const APP_SHELL_CACHE = 'tgeolis-app-shell-v3';
+const APP_SHELL_CACHE = 'tgeolis-app-shell-v4';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => {
