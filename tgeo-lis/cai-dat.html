@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <title>Bộ Cài iPhone — TGeo LIS (Lê Đức Thắng - 0965357768)</title>
+  <link rel="apple-touch-icon" href="./icon-512.png" />
+  <style>
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; min-height: 100dvh; background: radial-gradient(circle at top, #1e293b, #020617 70%); color: #f8fafc; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .card { width: 100%; max-width: 420px; background: rgba(15, 23, 42, 0.94); border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 24px; padding: 24px 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.6); text-align: center; }
+    .logo { width: 88px; height: 88px; border-radius: 22px; border: 2px solid #fbbf24; margin: 0 auto 14px; display: block; }
+    h1 { margin: 0; font-size: 22px; color: #fbbf24; }
+    .author { margin: 6px 0 16px; font-size: 13px; color: #38bdf8; font-weight: 600; }
+    .desc { font-size: 13px; color: #cbd5e1; line-height: 1.55; margin-bottom: 18px; text-align: left; background: #020617; padding: 12px 14px; border-radius: 14px; border: 1px solid #1e293b; }
+    .btn-install { display: block; width: 100%; padding: 15px 16px; border-radius: 16px; background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #020617; font-weight: 800; font-size: 15px; text-decoration: none; box-shadow: 0 8px 24px rgba(245, 158, 11, 0.35); margin-bottom: 10px; }
+    .btn-open { display: block; width: 100%; padding: 13px 16px; border-radius: 16px; background: #1e293b; color: #38bdf8; font-weight: 700; font-size: 14px; text-decoration: none; border: 1px solid rgba(56, 189, 248, 0.4); }
+    .steps { margin-top: 18px; text-align: left; font-size: 12.5px; color: #94a3b8; line-height: 1.6; }
+    .steps b { color: #fef08a; }
+    .zalo-warn { display: none; background: #7f1d1d; border: 1px solid #f87171; color: #fecaca; padding: 12px; border-radius: 14px; font-size: 13px; font-weight: 600; margin-bottom: 14px; text-align: left; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="./icon-512.png" alt="TGeo LIS" class="logo" />
+    <h1>TGeo LIS v1.0.2</h1>
+    <div class="author">Tác giả: Lê Đức Thắng • ĐT/Zalo: 0965357768</div>
+    <div id="zaloWarn" class="zalo-warn">
+      ⚠️ Bạn đang mở trong Zalo. Hãy bấm dấu <b>•••</b> ở góc trên bên phải rồi chọn <b>"Mở bằng Safari"</b> để cài đặt lên iPhone!
+    </div>
+    <div class="desc">
+      • Đọc trực tiếp file bản đồ <b>.DGN (v7 &amp; v8)</b>, <b>.DWG</b>, <b>.DXF</b>, <b>Shapefile (.zip)</b><br/>
+      • Chuyển đổi <b>DGN → DWG / DXF</b> giữ nguyên 100% tọa độ VN-2000<br/>
+      • Liên kết cổng <b>VNPT-iLIS LPM</b>, Tìm mốc AR/Giọng nói, Quét Sổ đỏ 2024
+    </div>
+    <a class="btn-install" href="./TGeo-LIS-iPhone.mobileconfig">📲 CÀI BỘ CÀI LÊN IPHONE (.mobileconfig)</a>
+    <a class="btn-open" href="./index.html">🚀 Mở Trực Tiếp Ứng Dụng Ngay</a>
+    <div class="steps">
+      <b>Hướng dẫn 3 bước cài ra màn hình chính iPhone (không cần cáp, không hết hạn):</b><br/>
+      1. Mở trang này bằng <b>Safari</b> và bấm nút vàng <b>Cài Bộ Cài Lên iPhone</b> → chọn <b>Cho phép</b>.<br/>
+      2. Mở <b>Cài đặt (Settings)</b> của iPhone → bấm vào dòng <b>Đã tải về hồ sơ (Profile Downloaded)</b> ngay đầu trang.<br/>
+      3. Bấm <b>Cài đặt (Install)</b> ở góc trên bên phải → ứng dụng <b>TGeo LIS</b> sẽ xuất hiện ngay ngoài màn hình chính!
+    </div>
+  </div>
+  <script>
+    if (/Zalo/i.test(navigator.userAgent)) {
+      document.getElementById('zaloWarn').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
