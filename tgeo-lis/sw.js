@@ -15,7 +15,8 @@ self.addEventListener('fetch', (event) => {
 
   if (
     url.hostname === 'tiles.openfreemap.org' ||
-    url.hostname.endsWith('.basemaps.cartocdn.com')
+    url.pathname.includes('/World_Street_Map/') ||
+    url.pathname.includes('/Reference/World_')
   ) {
     event.respondWith(
       (async () => {
