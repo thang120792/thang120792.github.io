@@ -1,20 +1,19 @@
 {
     "appId":  "vn.leducthang.tgeolis",
-    "version":  "2.3.0",
-    "buildNumber":  11,
+    "version":  "2.3.1",
+    "buildNumber":  12,
     "minRequiredBuild":  1,
     "mandatory":  false,
-    "releasedAtIso":  "2026-12-30T04:55:59Z",
-    "title":  "TGeo LIS Max Pro v2.3.0 (Build 11)",
+    "releasedAtIso":  "2026-12-30T05:14:54Z",
+    "title":  "TGeo LIS Max Pro v2.3.1 (Build 12)",
     "notes":  [
-                  "Tích hợp lõi Swift iOS Live-OTA (AppUpdatePlugin + CryptoKit SHA-256) trực tiếp vào bộ cài iPhone .IPA: từ bản v2.3.0 (Build 11) trở đi, iPhone cài bằng .IPA tự tải ngầm và cập nhật trực tiếp 1 chạm ngay trong ứng dụng trong 3 giây mà không cần cắm máy tính",
-                  "Nâng cấp Đo Camera AR 3D IMU 60Hz chống giật cú chạm, hộp Chuẩn Máy 1 chạm \u0026 bù phối cảnh mặt đất 3D",
-                  "Giao diện Buồng lái Bản đồ Thực địa Pro (chồng nhiều bản đồ 📁+ và tìm kiếm tức thì 🔍)"
+                  "Gỡ bỏ công cụ iLIS LPM khỏi thanh điều hướng, tinh gọn thành 6 mục rộng thoáng dễ chạm ngoài thực địa",
+                  "Bổ sung nút \"✕ Đóng hết\" 1 chạm ngay trên màn hình Bản đồ (và trong Quản lý Lớp / Quản lý Tệp / DGN↔DWG) giúp đóng tức thì toàn bộ bản đồ, lớp chồng, thửa đất và mọi tác vụ đang bật trên màn hình (bảo toàn 100% Bản quyền VIP \u0026 điểm mốc đã lưu)"
               ],
     "webUrl":  "https://thang120792.github.io/tgeo-lis/",
     "installPageUrl":  "https://thang120792.github.io/tgeo-lis/cai-dat.html",
     "otaFilesUrl":  "https://thang120792.github.io/tgeo-lis/ota-files.json",
     "apkUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.apk",
     "ipaUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.ipa",
-    "sha256Apk":  "b6aac74f96d63bf8cf659066ad612a799aaedbe4a9aadef181d204f059187574"
+    "sha256Apk":  "be38f1a2c84d2f537f15546458749ad9e4020c6fb6115bc7685cacbf05d65642"
 }

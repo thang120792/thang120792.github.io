@@ -1,33 +1,33 @@
 {
     "appId":  "vn.leducthang.tgeolis",
-    "version":  "2.3.0",
-    "buildNumber":  11,
-    "totalBytes":  2987769,
+    "version":  "2.3.1",
+    "buildNumber":  12,
+    "totalBytes":  2981221,
     "files":  [
                   {
-                      "path":  "assets/index-BmLpejin.css",
-                      "size":  143864,
-                      "sha256":  "1f06e5bf7449132a6b685b20415bdc288b01a55e6a3c1d8e231112d06ec791d1"
+                      "path":  "assets/index-Bn6DdU6L.css",
+                      "size":  145059,
+                      "sha256":  "1253d3369046cee53fb1544312a08d0c2eae8d20a41a40714f0573d4d7d9b310"
                   },
                   {
-                      "path":  "assets/index-D_9k59a-.js",
-                      "size":  2808852,
-                      "sha256":  "b4dcd1971d2c921ce9b696480302940e073e069e039f74ece854d3e5b6cfecf0"
+                      "path":  "assets/index-DFtNIo0-.js",
+                      "size":  2801229,
+                      "sha256":  "dcb383560e8468690c16dee2f1e3ef1270db6e910d5e2da43a59a2d8e3312525"
                   },
                   {
-                      "path":  "assets/web-BQoSvbtw.js",
-                      "size":  361,
-                      "sha256":  "a9cbdba6759eed7686fcf6e2cd5e58f13442aa757827349412835bc38fe9ccde"
-                  },
-                  {
-                      "path":  "assets/web-CJa-xuI6.js",
+                      "path":  "assets/web-CSjKjoXs.js",
                       "size":  8686,
-                      "sha256":  "ab5e824ff8a92d3feae8e8a1031af18fd73e7478d32bcf534b525d258481ae85"
+                      "sha256":  "2a68f9aefd852810cce8a73d8d8f9d375b1e370febc7695440cad30fc5110543"
                   },
                   {
-                      "path":  "assets/web-V07A_sCf.js",
+                      "path":  "assets/web-D55vpIUk.js",
                       "size":  896,
-                      "sha256":  "075a0c0376213de9baddc10c2655006103b5b73698efbd3f7436069b85204a59"
+                      "sha256":  "cfcf7a239e09d936574fbf33024a6a21fa54003eaa2b928bb76e8ca872ab1a74"
+                  },
+                  {
+                      "path":  "assets/web-DcOSvQjS.js",
+                      "size":  361,
+                      "sha256":  "723f09faa315eb825e41b7d6c3c8e1ec90d4a85628c387d77383618001df5425"
                   },
                   {
                       "path":  "icon-192.png",
@@ -42,7 +42,7 @@
                   {
                       "path":  "index.html",
                       "size":  1103,
-                      "sha256":  "7e86add143f5a92c7a1408aa8579f72732bce94a6d2cb14f155ef91023627649"
+                      "sha256":  "8414f62b023bbeb8acd24d113f5114fe91ad147003fe7e5f993a1d9f616293de"
                   },
                   {
                       "path":  "manifest.json",
@@ -52,12 +52,12 @@
                   {
                       "path":  "sw.js",
                       "size":  2650,
-                      "sha256":  "05e6b791605acb61952689af5e44371c1e6cae23c377ca718f4c1671568b076b"
+                      "sha256":  "711f711f83e7dc79640bd90de19652426d69dc09d9f12fa8521866416319fb37"
                   },
                   {
                       "path":  "version.json",
-                      "size":  1451,
-                      "sha256":  "271ab6acc66a4261ee82626f464e10d0759c1124ddcf27a11d259f8046388f94"
+                      "size":  1331,
+                      "sha256":  "483728ffb73902f0ef61906baba3377eeb2f4b5b7c8370afa4f7fde60ad11dfe"
                   }
               ]
 }
