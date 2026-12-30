@@ -1,19 +1,20 @@
 {
     "appId":  "vn.leducthang.tgeolis",
-    "version":  "2.3.1",
-    "buildNumber":  12,
+    "version":  "2.4.0",
+    "buildNumber":  13,
     "minRequiredBuild":  1,
     "mandatory":  false,
-    "releasedAtIso":  "2026-12-30T05:14:54Z",
-    "title":  "TGeo LIS Max Pro v2.3.1 (Build 12)",
+    "releasedAtIso":  "2026-12-30T09:39:22Z",
+    "title":  "TGeo LIS Max Pro v2.4.0 (Build 13)",
     "notes":  [
-                  "Gỡ bỏ công cụ iLIS LPM khỏi thanh điều hướng, tinh gọn thành 6 mục rộng thoáng dễ chạm ngoài thực địa",
-                  "Bổ sung nút \"✕ Đóng hết\" 1 chạm ngay trên màn hình Bản đồ (và trong Quản lý Lớp / Quản lý Tệp / DGN↔DWG) giúp đóng tức thì toàn bộ bản đồ, lớp chồng, thửa đất và mọi tác vụ đang bật trên màn hình (bảo toàn 100% Bản quyền VIP \u0026 điểm mốc đã lưu)"
+                  "Thêm nút \"↗ Tới lớp mở\" 1 chạm ngay trên màn hình Bản đồ và nút \"↗ Tới\" riêng cho từng tờ bản đồ chồng trong Quản lý Lớp (tự động bay tới đúng khung bao của lớp phủ vừa mở hoặc thửa đất vừa dựng)",
+                  "Nâng cấp toàn diện Quét OCR Bảng Tọa Độ Sổ Đỏ: mở tự do file ảnh chụp sẵn trong Máy/Zalo, bàn xoay 90° \u0026 khoanh cắt riêng khung bảng số, thuật toán khử hoa văn nền hồng cánh sen Sổ đỏ 300 DPI, đọc chuẩn dấu chấm/phẩy Việt Nam \u0026 tự khử đỉnh khóa trùng lặp",
+                  "Nâng cấp Quét Mã QR Sổ Đỏ 2024 Đa Tầng: Camera quét trực tiếp có Zoom cận cảnh 1x/2x/3x \u0026 Đèn Flash + Tháp quét ảnh 7 vùng góc trang bắt nhạy mã QR nhỏ 2cm"
               ],
     "webUrl":  "https://thang120792.github.io/tgeo-lis/",
     "installPageUrl":  "https://thang120792.github.io/tgeo-lis/cai-dat.html",
     "otaFilesUrl":  "https://thang120792.github.io/tgeo-lis/ota-files.json",
     "apkUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.apk",
     "ipaUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.ipa",
-    "sha256Apk":  "be38f1a2c84d2f537f15546458749ad9e4020c6fb6115bc7685cacbf05d65642"
+    "sha256Apk":  "abdb113616385a6c931529bc2717579ab0edf2b22e15a864c5bb8a15c1fbc95c"
 }
