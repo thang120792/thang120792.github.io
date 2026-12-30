@@ -1,0 +1,63 @@
+{
+    "appId":  "vn.leducthang.tgeolis",
+    "version":  "2.3.0",
+    "buildNumber":  11,
+    "totalBytes":  2987769,
+    "files":  [
+                  {
+                      "path":  "assets/index-BmLpejin.css",
+                      "size":  143864,
+                      "sha256":  "1f06e5bf7449132a6b685b20415bdc288b01a55e6a3c1d8e231112d06ec791d1"
+                  },
+                  {
+                      "path":  "assets/index-D_9k59a-.js",
+                      "size":  2808852,
+                      "sha256":  "b4dcd1971d2c921ce9b696480302940e073e069e039f74ece854d3e5b6cfecf0"
+                  },
+                  {
+                      "path":  "assets/web-BQoSvbtw.js",
+                      "size":  361,
+                      "sha256":  "a9cbdba6759eed7686fcf6e2cd5e58f13442aa757827349412835bc38fe9ccde"
+                  },
+                  {
+                      "path":  "assets/web-CJa-xuI6.js",
+                      "size":  8686,
+                      "sha256":  "ab5e824ff8a92d3feae8e8a1031af18fd73e7478d32bcf534b525d258481ae85"
+                  },
+                  {
+                      "path":  "assets/web-V07A_sCf.js",
+                      "size":  896,
+                      "sha256":  "075a0c0376213de9baddc10c2655006103b5b73698efbd3f7436069b85204a59"
+                  },
+                  {
+                      "path":  "icon-192.png",
+                      "size":  4794,
+                      "sha256":  "0a27a42c6c36db6ddade1af8998e8147d21e851228a28f0823073d8f44b9f921"
+                  },
+                  {
+                      "path":  "icon-512.png",
+                      "size":  14394,
+                      "sha256":  "cf4afa25cb68a01e757cc0b9246ddbca8b6d7e8200859c3d1d0952d83ab463cb"
+                  },
+                  {
+                      "path":  "index.html",
+                      "size":  1103,
+                      "sha256":  "7e86add143f5a92c7a1408aa8579f72732bce94a6d2cb14f155ef91023627649"
+                  },
+                  {
+                      "path":  "manifest.json",
+                      "size":  718,
+                      "sha256":  "c4ed5aa00581e27f738c1165a939f6dcbf6c7a05b56c8ff2150de48127083c0f"
+                  },
+                  {
+                      "path":  "sw.js",
+                      "size":  2650,
+                      "sha256":  "05e6b791605acb61952689af5e44371c1e6cae23c377ca718f4c1671568b076b"
+                  },
+                  {
+                      "path":  "version.json",
+                      "size":  1451,
+                      "sha256":  "271ab6acc66a4261ee82626f464e10d0759c1124ddcf27a11d259f8046388f94"
+                  }
+              ]
+}

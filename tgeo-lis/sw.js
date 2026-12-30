@@ -1,7 +1,7 @@
 // TGeo LIS Offline Service Worker & OTA Hot-Updater (Android & iPhone iOS PWA) - Tác giả: Lê Đức Thắng (0965357768)
 // Lưu đệm khung ứng dụng và bản đồ đường ngoại tuyến; KHÔNG lưu đệm version.json để kiểm tra bản cập nhật luôn tức thì.
 const OSM_TILE_CACHE = 'tgeolis-offline-osm-v1';
-const APP_SHELL_CACHE = 'tgeolis-app-shell-b10';
+const APP_SHELL_CACHE = 'tgeolis-app-shell-b11';
 
 self.addEventListener('install', () => self.skipWaiting());
 
@@ -30,10 +30,12 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
 
-  // Tuyệt đối KHÔNG lưu đệm tệp khai báo cập nhật version.json, hồ sơ .mobileconfig và trang cai-dat.html
+  // Tuyệt đối KHÔNG lưu đệm tệp khai báo cập nhật version.json, ota-files.json, hồ sơ .mobileconfig và trang cai-dat.html
   if (
     url.pathname.endsWith('/version.json') ||
     url.pathname.endsWith('version.json') ||
+    url.pathname.endsWith('/ota-files.json') ||
+    url.pathname.endsWith('ota-files.json') ||
     url.pathname.endsWith('.mobileconfig') ||
     url.pathname.endsWith('/cai-dat.html')
   ) {

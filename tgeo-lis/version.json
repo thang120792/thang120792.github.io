@@ -1,20 +1,20 @@
 {
     "appId":  "vn.leducthang.tgeolis",
-    "version":  "2.2.1",
-    "buildNumber":  10,
+    "version":  "2.3.0",
+    "buildNumber":  11,
     "minRequiredBuild":  1,
     "mandatory":  false,
-    "releasedAtIso":  "2026-12-30T04:25:48Z",
-    "title":  "TGeo LIS Max Pro v2.2.1 (Build 10)",
+    "releasedAtIso":  "2026-12-30T04:55:59Z",
+    "title":  "TGeo LIS Max Pro v2.3.0 (Build 11)",
     "notes":  [
-                  "Nâng cấp đại phẫu thuật toán Đo Camera AR 3D IMU 60Hz: tính góc trục quang học 3D thực (chính xác cả khi cầm dọc, xoay ngang máy, nghiêng cổ tay và ngước trên chân trời \u003e90° không bị nhảy góc Gimbal Lock)",
-                  "Bổ sung bộ lọc thích ứng chống rung tay \u0026 bộ đệm chống giật cú chạm ngón tay (Pre-Tap Anti-Shake) khi Chấm Điểm / Khóa Chân / Khóa Đỉnh",
-                  "Bổ sung Hộp Chuẩn Máy 1 chạm theo khoảng cách mốc thực tế (lưu tự động độ bù góc cảm biến \u0026 chiều cao mắt/sào RTK)",
-                  "Vẽ trực tiếp điểm chốt 3D AR, dây thước kéo sống và đa giác diện tích lên màn hình Camera + Chế độ Vật Chuẩn Đóng Băng Ảnh có Bù Biến Dạng Phối Cảnh Mặt Đất 3D"
+                  "Tích hợp lõi Swift iOS Live-OTA (AppUpdatePlugin + CryptoKit SHA-256) trực tiếp vào bộ cài iPhone .IPA: từ bản v2.3.0 (Build 11) trở đi, iPhone cài bằng .IPA tự tải ngầm và cập nhật trực tiếp 1 chạm ngay trong ứng dụng trong 3 giây mà không cần cắm máy tính",
+                  "Nâng cấp Đo Camera AR 3D IMU 60Hz chống giật cú chạm, hộp Chuẩn Máy 1 chạm \u0026 bù phối cảnh mặt đất 3D",
+                  "Giao diện Buồng lái Bản đồ Thực địa Pro (chồng nhiều bản đồ 📁+ và tìm kiếm tức thì 🔍)"
               ],
     "webUrl":  "https://thang120792.github.io/tgeo-lis/",
     "installPageUrl":  "https://thang120792.github.io/tgeo-lis/cai-dat.html",
+    "otaFilesUrl":  "https://thang120792.github.io/tgeo-lis/ota-files.json",
     "apkUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.apk",
     "ipaUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.ipa",
-    "sha256Apk":  "8b4db92ceca756ddf568d6890a2a75408049132b095708466b76f8983f94a4de"
+    "sha256Apk":  "b6aac74f96d63bf8cf659066ad612a799aaedbe4a9aadef181d204f059187574"
 }
