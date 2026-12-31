@@ -1,20 +1,20 @@
 {
     "appId":  "vn.leducthang.tgeolis",
-    "version":  "2.4.0",
-    "buildNumber":  13,
+    "version":  "2.5.0",
+    "buildNumber":  14,
     "minRequiredBuild":  1,
     "mandatory":  false,
-    "releasedAtIso":  "2026-12-30T09:39:22Z",
-    "title":  "TGeo LIS Max Pro v2.4.0 (Build 13)",
+    "releasedAtIso":  "2026-12-31T04:48:08Z",
+    "title":  "TGeo LIS Max Pro v2.5.0 (Build 14)",
     "notes":  [
-                  "Thêm nút \"↗ Tới lớp mở\" 1 chạm ngay trên màn hình Bản đồ và nút \"↗ Tới\" riêng cho từng tờ bản đồ chồng trong Quản lý Lớp (tự động bay tới đúng khung bao của lớp phủ vừa mở hoặc thửa đất vừa dựng)",
-                  "Nâng cấp toàn diện Quét OCR Bảng Tọa Độ Sổ Đỏ: mở tự do file ảnh chụp sẵn trong Máy/Zalo, bàn xoay 90° \u0026 khoanh cắt riêng khung bảng số, thuật toán khử hoa văn nền hồng cánh sen Sổ đỏ 300 DPI, đọc chuẩn dấu chấm/phẩy Việt Nam \u0026 tự khử đỉnh khóa trùng lặp",
-                  "Nâng cấp Quét Mã QR Sổ Đỏ 2024 Đa Tầng: Camera quét trực tiếp có Zoom cận cảnh 1x/2x/3x \u0026 Đèn Flash + Tháp quét ảnh 7 vùng góc trang bắt nhạy mã QR nhỏ 2cm"
+                  "Mở khóa Dùng thử Full 100% chức năng trong 1 tháng (30 ngày, không giới hạn lượt chuyển đổi và xuất 9 định dạng tệp GIS/CAD)",
+                  "Bổ sung công cụ Màu Nền Bản Đồ Địa Chính Đối Soát trong hộp Lớp Bản Đồ (lót nền giấy can 0-100% đúng phạm vi tờ bản đồ đẩy lên, tự đảo nét trắng - đen sắc nét, giữ nguyên 100% ảnh vệ tinh nền bên dưới)",
+                  "Tinh chỉnh thanh tiêu đề di động 2 tầng gọn gàng trên màn hình iPhone \u0026 Android"
               ],
     "webUrl":  "https://thang120792.github.io/tgeo-lis/",
     "installPageUrl":  "https://thang120792.github.io/tgeo-lis/cai-dat.html",
     "otaFilesUrl":  "https://thang120792.github.io/tgeo-lis/ota-files.json",
     "apkUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.apk",
     "ipaUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.ipa",
-    "sha256Apk":  "abdb113616385a6c931529bc2717579ab0edf2b22e15a864c5bb8a15c1fbc95c"
+    "sha256Apk":  "a1dde5aadad6c43e22104ac7225f2f01c6b1faaa3dc836860537f255878c1f4b"
 }
