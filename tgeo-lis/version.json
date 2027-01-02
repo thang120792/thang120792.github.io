@@ -1,20 +1,20 @@
 {
     "appId":  "vn.leducthang.tgeolis",
-    "version":  "2.5.0",
-    "buildNumber":  14,
+    "version":  "2.6.0",
+    "buildNumber":  15,
     "minRequiredBuild":  1,
     "mandatory":  false,
-    "releasedAtIso":  "2026-12-31T04:48:08Z",
-    "title":  "TGeo LIS Max Pro v2.5.0 (Build 14)",
+    "releasedAtIso":  "2027-01-02T13:06:12Z",
+    "title":  "TGeo LIS Max Pro v2.6.0 (Build 15)",
     "notes":  [
-                  "Mở khóa Dùng thử Full 100% chức năng trong 1 tháng (30 ngày, không giới hạn lượt chuyển đổi và xuất 9 định dạng tệp GIS/CAD)",
-                  "Bổ sung công cụ Màu Nền Bản Đồ Địa Chính Đối Soát trong hộp Lớp Bản Đồ (lót nền giấy can 0-100% đúng phạm vi tờ bản đồ đẩy lên, tự đảo nét trắng - đen sắc nét, giữ nguyên 100% ảnh vệ tinh nền bên dưới)",
-                  "Tinh chỉnh thanh tiêu đề di động 2 tầng gọn gàng trên màn hình iPhone \u0026 Android"
+                  "Nâng cấp Ảnh Bản Đồ Siêu Nét Ultra-HD 2x (Retina 512x512 phóng nét tới Zoom 21-24, bộ lọc làm rõ mái nhà \u0026 bờ thửa, 6 chế độ nền Google + Esri Maxar)",
+                  "Bổ sung Mô phỏng Thủy văn Giọt nước chảy tràn \u0026 Ngập lụt 3D DEM (+1m..+15m cảnh báo thửa đất/công trình DGN bị ngập)",
+                  "Nâng cấp Khóa Nguồn Chống Trộm \u0026 Mã hóa bảo vệ bản quyền trên Web, Android APK và iPhone IPA"
               ],
     "webUrl":  "https://thang120792.github.io/tgeo-lis/",
     "installPageUrl":  "https://thang120792.github.io/tgeo-lis/cai-dat.html",
     "otaFilesUrl":  "https://thang120792.github.io/tgeo-lis/ota-files.json",
     "apkUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.apk",
     "ipaUrl":  "https://github.com/thang120792/thang120792.github.io/releases/download/tgeo-lis-v2.0.0/TGeo-LIS-2.0.0.ipa",
-    "sha256Apk":  "a1dde5aadad6c43e22104ac7225f2f01c6b1faaa3dc836860537f255878c1f4b"
+    "sha256Apk":  "ea0e0f0f5b24d59250a6b9e274e2c9de21ae894502b9b4a0e022f66339b29a33"
 }
